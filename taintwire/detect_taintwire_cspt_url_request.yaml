@@ -8,7 +8,7 @@ description: >-
     the current URL) into the URL of a request: fetch, $fetch, axios and axios.get/post/...,
     window.fetch, XMLHttpRequest.open, new WebSocket or new EventSource. Review whether the
     value can change the request path.
-severity: medium
+severity: low
 type: taintwire
 tech:
     - next
